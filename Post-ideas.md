@@ -31,7 +31,7 @@
 ### a11y
 
 * [responsive tables builder](https://github.com/rootwork/responsive-tables-builder), or maybe just components/syntax for this
-* accessible SVGs/best practices
+* [accessible SVGs/best practices](https://gitlab.com/radicons/radicons/-/blob/main/docs/technical-guidelines.md)
 * [motion Sass mixin](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_motion.scss)
 
 ### frontend
