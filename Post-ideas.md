@@ -4,8 +4,10 @@
 * rss, atom(?), etc. versions of shortcodes, e.g. [rootwork's youtube](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/shortcodes)
 * [responsive grid shortcode](https://github.com/exotica-jewelry/multietch-dev/blob/main/layouts/shortcodes/grid.html)
 * content-transforming partials ([functions](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/partials/function))
-* Hugo modules (example site, though needs updating)
+* Hugo modules ([example site](https://github.com/rootwork/hugo-module-site), though needs updating)
 * [data (and data tables)](https://github.com/exotica-jewelry/multietch-dev/tree/main/layouts/partials/data)
+* Date-only timestamps in Atom feeds: Adding hours, adding random seconds
+* creating [valid terms](https://github.com/rootwork/rootwork.org/blob/main/hugo/data/terms.yaml) and [related keywords](https://github.com/rootwork/rootwork.org/blob/main/hugo/layouts/partials/function/vars/getKeywords.html)
 
 ### Drupal
 
@@ -29,9 +31,10 @@
 
 * [responsive tables builder](https://github.com/rootwork/responsive-tables-builder), or maybe just components/syntax for this
 * accessible SVGs/best practices
+* [motion Sass mixin](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_motion.scss)
 
 ### frontend
 
 * using gulp4: stuff from Premail, [GET](https://github.com/rootwork/GET)
-* Sass mixins
+* Sass mixins: [long-shadow](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_long-shadow.scss), [switch](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_switch.scss)
 * Markdown definition list syntax (is bizarre)
