@@ -1,5 +1,6 @@
 ### Hugo
 
+* [new blog post script](https://github.com/rootwork/rootwork.org/blob/main/scripts/new_blog_post.sh)
 * [deadlink](https://github.com/rootwork/rootwork.org/blob/main/hugo/layouts/shortcodes/deadlink.html)
 * rss, atom(?), etc. versions of shortcodes, e.g. [rootwork's youtube](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/shortcodes)
 * [responsive grid shortcode](https://github.com/exotica-jewelry/multietch-dev/blob/main/layouts/shortcodes/grid.html)
@@ -17,7 +18,7 @@
 ### bash
 
 * [boilerplate](https://github.com/rootwork/bash-scripts/tree/main/boilerplate)
-* [mod(ern) images](https://github.com/rootwork/bash-scripts/blob/main/images/modimg.sh)
+* [mod(ern) images](https://github.com/rootwork/bash-scripts/blob/main/images/modimg.sh) and related [Hugo-specific version](https://github.com/rootwork/rootwork.org/blob/main/scripts/image_optimize.sh)
 * [video tools](https://github.com/BellsOfTheCascades/helpers/blob/main/video-editing.md), including [vidcap](https://github.com/rootwork/bash-scripts/blob/main/videos/vidcap.sh) and [convertvid](https://github.com/rootwork/bash-scripts/blob/main/videos/convertvid.sh)
 * [PDF absurdity](https://github.com/BellsOfTheCascades/helpers/blob/main/program-pdf.md)
 * [imagedate](https://github.com/rootwork/bash-scripts/blob/main/images/imagedate.sh)
