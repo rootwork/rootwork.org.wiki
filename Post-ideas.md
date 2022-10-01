@@ -1,8 +1,11 @@
 ### Hugo
 
-* deadlink
-* content-transforming partials (functions)
+* [deadlink](https://github.com/rootwork/rootwork.org/blob/main/hugo/layouts/shortcodes/deadlink.html)
+* rss, atom(?), etc. versions of shortcodes, e.g. [rootwork's youtube](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/shortcodes)
+* [responsive grid shortcode](https://github.com/exotica-jewelry/multietch-dev/blob/main/layouts/shortcodes/grid.html)
+* content-transforming partials ([functions](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/partials/function))
 * Hugo modules (example site, though needs updating)
+* [data (and data tables)](https://github.com/exotica-jewelry/multietch-dev/tree/main/layouts/partials/data)
 
 ### Drupal
 
