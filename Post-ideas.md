@@ -38,4 +38,4 @@
 
 * using gulp4: stuff from Premail, [GET](https://github.com/rootwork/GET)
 * Sass mixins: [long-shadow](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_long-shadow.scss), [switch](https://github.com/rootwork/rootwork.org/blob/main/hugo/assets/sass/base/_switch.scss)
-* Markdown definition list syntax (is bizarre)
+* Markdown definition list syntax (is [bizarre](https://twitter.com/rootwork/status/1557848490570485760))
