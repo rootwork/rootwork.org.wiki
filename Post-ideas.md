@@ -7,7 +7,7 @@
 * content-transforming partials ([functions](https://github.com/rootwork/rootwork.org/tree/main/hugo/layouts/partials/function))
 * Hugo modules ([example site](https://github.com/rootwork/hugo-module-site), though needs updating)
 * [data (and data tables)](https://github.com/exotica-jewelry/multietch-dev/tree/main/layouts/partials/data)
-* Date-only timestamps in Atom feeds: Adding hours, adding random seconds
+* Date-only timestamps in Atom feeds: [Adding hours, adding random seconds](https://github.com/rootwork/rootwork.org/blob/main/hugo/layouts/partials/function/vars/getDate.html)
 * creating [valid terms](https://github.com/rootwork/rootwork.org/blob/main/hugo/data/terms.yaml) and [related keywords](https://github.com/rootwork/rootwork.org/blob/main/hugo/layouts/partials/function/vars/getKeywords.html)
 
 ### Drupal
